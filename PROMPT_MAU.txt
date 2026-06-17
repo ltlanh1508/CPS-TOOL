@@ -1,0 +1,22 @@
+
+# Prompt ví dụ cho LLM Creative Problem Solver
+
+1. Làm sao để sinh viên học lập trình Python hiệu quả hơn?
+
+2. Làm sao để xây dựng một công cụ AI hỗ trợ sinh viên tìm ý tưởng nghiên cứu?
+
+3. Làm sao để tăng sự tham gia của sinh viên trong lớp học?
+
+4. Làm sao để giảm lỗi khi triển khai phần mềm AI trong trường học?
+
+5. Làm sao để tạo hoạt động nhóm giúp sinh viên hiểu bài tốt hơn?
+
+6. Làm sao để xây dựng web app hỗ trợ giáo viên soạn bài bằng AI?
+
+7. Làm sao để học sinh THCS yêu thích STEM hơn?
+
+8. Làm sao để phát triển một sản phẩm công nghệ có tính ứng dụng thực tế?
+
+9. Làm sao để quản lý một dự án phần mềm đúng tiến độ?
+
+10. Làm sao để thiết kế một mô hình học tập sáng tạo dựa trên AI?

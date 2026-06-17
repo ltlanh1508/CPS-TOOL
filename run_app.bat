@@ -1,0 +1,6 @@
+@echo off
+echo Installing requirements...
+pip install -r requirements.txt
+echo Starting LLM Creative Problem Solver...
+streamlit run app.py
+pause
